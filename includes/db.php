@@ -1,9 +1,9 @@
 <?php
-$host   = getenv('DB_HOST') ?: 'awe-london-davidfranics791-03af.i.aivencloud.com';
+$host   = getenv('DB_HOST') ?: 'mysql-1b277b77-davidfranics791-03af.a.aivencloud.com';
 $port   = getenv('DB_PORT') ?: '20263';
 $db     = getenv('DB_NAME') ?: 'defaultdb';
 $user   = getenv('DB_USER') ?: 'avnadmin';
-$pass   = getenv('DB_PASS') ?: 'AVNS_3jB_3TGRVedv1T3z6ON';
+$pass   = getenv('DB_PASS') ?: 'AVNS_1HbdTwdPGx7CD8glUn_';
 $caPath = getenv('DB_SSL_CA') ?: '';
 
 $dsn = "mysql:host={$host};port={$port};dbname={$db};charset=utf8mb4";
