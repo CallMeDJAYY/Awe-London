@@ -1,7 +1,7 @@
 # Awe London — PHP & MySQL Nail Studio Web Application
 
 ## Folder Structure
-- `index.php` — Login & registration gate (redirects authenticated users to `home.php`)
+- `index.php` — Login & registration gate redirects authenticated users to `home.php`)
 - `home.php` — Main landing page, GBP treatment menu, and live estimator
 - `lookbook.php` — Filterable editorial nail gallery with lightbox modal
 - `booking.php` — Full CRUD appointment booking and management (Create, Read, Update, Delete)
@@ -18,4 +18,4 @@
 1. Copy the `awe-london` folder into `htdocs/`.
 2. Open **phpMyAdmin** and import `database.sql`.
 3. Update `includes/db.php` if your MySQL username/password differs from `root` / `""`.
-4. Open `http://localhost/awe-london/index.php`, register an account, and sign in.
+4. Open `https://awe-london.onrender.com/home.php`, register an account, and sign in.
