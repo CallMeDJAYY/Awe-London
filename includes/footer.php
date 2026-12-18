@@ -5,7 +5,7 @@
       <a href="lookbook.php">Lookbook</a> &bull;
       <a href="booking.php">Appointments</a> &bull;
       <a href="contact.php">Contact Studio</a> &bull;
-      <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a>
+      <a href="https://www.instagram.com/awelondon?hvrq=MXhjb29rMGF1ZXp3aw==" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a>
     </p>
   </footer>
 
